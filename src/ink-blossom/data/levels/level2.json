@@ -1,0 +1,15 @@
+{
+  "id": 2,
+  "name": "墨点纷飞",
+  "chapter": 1,
+  "difficulty": 1,
+  "duration": 60,
+  "enemySpawnInterval": 2.5,
+  "enemyCount": 8,
+  "enemies": [
+    { "type": "ink_block", "hp": 5, "score": 50 },
+    { "type": "ink_blob", "hp": 8, "score": 80 }
+  ],
+  "boss": null,
+  "unlockScore": 500
+}

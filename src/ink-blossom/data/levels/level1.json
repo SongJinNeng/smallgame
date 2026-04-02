@@ -1,0 +1,14 @@
+{
+  "id": 1,
+  "name": "初见墨境",
+  "chapter": 1,
+  "difficulty": 1,
+  "duration": 60,
+  "enemySpawnInterval": 3,
+  "enemyCount": 5,
+  "enemies": [
+    { "type": "ink_block", "hp": 5, "score": 50 }
+  ],
+  "boss": null,
+  "unlockScore": 0
+}

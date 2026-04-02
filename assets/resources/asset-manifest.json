@@ -1,0 +1,48 @@
+{
+  "textures": {
+    "petal": "花瓣 - 淡粉色樱花瓣，带墨边",
+    "bullets": {
+      "ink_dot": "墨点弹幕 - 黑色小圆点",
+      "ink_line": "墨线弹幕 - 细长墨线",
+      "ink_ring": "墨环弹幕 - 圆形墨圈",
+      "ink_wave": "墨波弹幕 - 波浪形墨迹"
+    },
+    "enemies": {
+      "ink_block": "墨块 - 不规则黑色方块",
+      "ink_blob": "墨团 - 不规则圆形墨迹"
+    },
+    "bosses": {
+      "ink_kirin": "墨麒麟 - 墨色麒麟剪影",
+      "ink_phoenix": "墨凤凰 - 墨色凤凰剪影，展翅状",
+      "ink_dragon": "墨龙 - 墨色龙形剪影，盘旋状"
+    },
+    "skills": {
+      "inkBlossom": "墨花绽放 - 粉色花朵图标",
+      "inkShield": "墨盾护体 - 黑色盾牌图标",
+      "inkSlow": "墨境缓流 - 蓝色时钟图标"
+    },
+    "ui": {
+      "bg_paper": "宣纸纹理背景",
+      "frame_scroll": "卷轴边框",
+      "btn_seal": "印章按钮",
+      "progress_ink": "水墨进度条"
+    }
+  },
+  "colors": {
+    "background": "#F5F0E6",
+    "ink_black": "#1A1A1A",
+    "ink_gray": "#4A4A4A",
+    "cinnabar_red": "#C53D43",
+    "petal_pink": "#FFB7C5"
+  },
+  "sounds": {
+    "shoot": "发射墨滴 - 水墨滴落声",
+    "hit": "击中敌人 - 水墨飞溅声",
+    "combo": "连击提示 - 清脆铃声",
+    "skill": "释放技能 - 水墨涌动声",
+    "boss": "Boss出现 - 低沉鼓声",
+    "victory": "胜利 - 悠扬古琴",
+    "defeat": "失败 - 低沉萧声",
+    "bgm": "背景音乐 - 古风轻音乐"
+  }
+}

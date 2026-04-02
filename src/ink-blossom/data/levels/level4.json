@@ -1,0 +1,15 @@
+{
+  "id": 4,
+  "name": "落花流水",
+  "chapter": 2,
+  "difficulty": 2,
+  "duration": 70,
+  "enemySpawnInterval": 2,
+  "enemyCount": 10,
+  "enemies": [
+    { "type": "ink_block", "hp": 8, "score": 60 },
+    { "type": "ink_blob", "hp": 12, "score": 100 }
+  ],
+  "boss": null,
+  "unlockScore": 2500
+}

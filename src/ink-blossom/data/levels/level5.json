@@ -1,0 +1,17 @@
+{
+  "id": 5,
+  "name": "墨凤凰之舞",
+  "chapter": 2,
+  "difficulty": 3,
+  "duration": 100,
+  "enemySpawnInterval": 0,
+  "enemyCount": 0,
+  "enemies": [],
+  "boss": {
+    "type": "ink_phoenix",
+    "name": "墨凤凰",
+    "hp": 500,
+    "score": 2000
+  },
+  "unlockScore": 4000
+}

@@ -1,0 +1,17 @@
+{
+  "engine": "cocos-creator-js",
+  "packages": [
+    "cocos-service"
+  ],
+  "scenes": [
+    {
+      "url": "db://assets/scenes/HomeScene.fire",
+      "name": "HomeScene"
+    },
+    {
+      "url": "db://assets/scenes/GameScene.fire",
+      "name": "GameScene"
+    }
+  ],
+  "start-scene": "db://assets/scenes/HomeScene.fire"
+}
