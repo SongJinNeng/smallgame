@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node:*)",
+      "WebFetch(domain:docs.siliconflow.cn)",
+      "WebSearch",
+      "WebFetch(domain:siliconflow.cn)",
+      "Bash(curl:*)",
+      "WebFetch(domain:api.siliconflow.cn)",
+      "Bash(node -e \":*)",
+      "Bash(git rm:*)",
+      "Bash(git add:*)",
+      "Bash(git commit -m ':*)",
+      "Bash(git push:*)"
+    ]
+  }
+}
